@@ -1,0 +1,23 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- 主色调 -->
+    <Color x:Key="PrimaryBlue">#0078D4</Color>
+    <Color x:Key="PrimaryLight">#429CE3</Color>
+    <Color x:Key="PrimaryDark">#005A9E</Color>
+
+    <!-- 中性色 -->
+    <Color x:Key="White">#FFFFFF</Color>
+    <Color x:Key="Gray10">#F3F3F3</Color>
+    <Color x:Key="Gray20">#E8E8E8</Color>
+    <Color x:Key="Gray30">#D1D1D1</Color>
+    <Color x:Key="Gray40">#A0A0A0</Color>
+    <Color x:Key="Gray50">#6B6B6B</Color>
+    <Color x:Key="Gray90">#1A1A1A</Color>
+
+    <!-- 语义色 -->
+    <Color x:Key="Success">#107C10</Color>
+    <Color x:Key="Warning">#FF8C00</Color>
+    <Color x:Key="Error">#D32F2F</Color>
+
+</ResourceDictionary>
